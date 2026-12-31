@@ -7,11 +7,11 @@ lat: 37.03807
 lng: -112.95551
 summary: From a narrow canyon up to snowy high country.
 cover:
-  src: /assets/photos/placeholder-alpine.svg
-  alt: Placeholder illustration of snowy peaks and pine trees
+  src: /assets/photos/water_canyon.JPEG
+  alt: The frozen spring in Water canyon
 photos:
-  - src: /assets/photos/placeholder-alpine.svg
-    alt: Placeholder illustration of snowy peaks and pine trees
+  - src: /assets/photos/water_canyon.JPEG
+    alt: The frozen spring in Water canyon
     caption: Lorem ipsum dolor sit amet.
   - src: /assets/photos/placeholder-canyon.svg
     alt: Placeholder illustration of layered canyon walls
@@ -23,8 +23,8 @@ videos:
     captions: /assets/video/placeholder.vtt
     transcript: No speech. The camera slowly zooms in on an illustrated desert at sunset.
 ---
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero, sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet.
+Water canyon spring in Hildale, Utah.
 
 ## Trail notes
 
-Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla.
+Water canyon trail starts in Hildatl, Utah. About a mile in, there is a spring giving the canyon its name. It was frozen when we went and required care to get past it. 

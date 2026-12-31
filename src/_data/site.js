@@ -6,7 +6,7 @@ export default {
     "Scott, Melissa, and Pica's photo and video journal of hikes in the deserts, canyons, and mountains of the United States.",
 
   // Set by the GitHub Pages workflow; used for the contact form's "thank you" redirect
-  url: process.env.SITE_URL || "http://localhost:8080",
+  url: (process.env.SITE_URL || "http://localhost:8080").replace(/\/$/, ""),
 
   // To use new mascot art, put the file in src/assets/images/ and change these lines
   mascot: {

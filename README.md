@@ -47,7 +47,7 @@ Messages are sent through [Formspree](https://formspree.io/). To set up the blog
 2. Copy the form endpoint from its Integration tab and paste it into `contact.endpoint` in `src/_data/site.js` (for example, `https://formspree.io/f/your-form-id`).
 3. Commit and push the change, then send a test message from the published site and confirm it arrives.
 
-Until an endpoint is configured, the contact page offers an email link instead of the form. After submission, Formspree displays its own confirmation page; a custom redirect requires a paid plan. Formspree handles spam filtering and may display a CAPTCHA.
+Until an endpoint is configured, the contact page offers an email link instead of the form. Successful submissions redirect to the custom `/thanks/` page. Formspree handles spam filtering and may display a CAPTCHA.
 
 ## Accessibility (WCAG 2.2 AA)
 

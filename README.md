@@ -41,7 +41,13 @@ Put videos on YouTube when you can. GitHub rejects files over 100 MB, and a publ
 
 ## Contact form
 
-Messages are sent through [FormSubmit](https://formsubmit.co/). After publishing, send one test message and click the activation link FormSubmit emails you. To keep your address out of the page source, replace it in `src/_data/site.js` with the random alias from that email. Spam protection is a hidden field only, with no CAPTCHA.
+Messages are sent through [Formspree](https://formspree.io/). To set up the blog's separate form:
+
+1. In your Formspree dashboard, create a new form and set its target email to `garmel765@gmail.com`. Verify the address if prompted.
+2. Copy the form endpoint from its Integration tab and paste it into `contact.endpoint` in `src/_data/site.js` (for example, `https://formspree.io/f/your-form-id`).
+3. Commit and push the change, then send a test message from the published site and confirm it arrives.
+
+Until an endpoint is configured, the contact page offers an email link instead of the form. After submission, Formspree displays its own confirmation page; a custom redirect requires a paid plan. Formspree handles spam filtering and may display a CAPTCHA.
 
 ## Accessibility (WCAG 2.2 AA)
 

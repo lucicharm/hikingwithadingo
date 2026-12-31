@@ -5,17 +5,11 @@ script: /assets/js/contact.js
 ---
 <div class="wrap narrow">
   <h1>Holler at us</h1>
+  {% if site.contact.endpoint %}
   <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. All fields are required.</p>
 
   <form class="contact-form" id="contact-form" action="{{ site.contact.endpoint }}" method="post">
     <div id="error-summary" class="error-summary" tabindex="-1" hidden></div>
-
-    <input type="hidden" name="_subject" value="New message from {{ site.title }}">
-    <input type="hidden" name="_next" value="{{ site.url }}/thanks/">
-    <input type="hidden" name="_template" value="table">
-    {# No CAPTCHA puzzle; the hidden "_honey" field catches simple spam bots instead #}
-    <input type="hidden" name="_captcha" value="false">
-    <input type="text" name="_honey" class="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
 
     <label for="name">Your name</label>
     <input type="text" id="name" name="name" autocomplete="name" required>
@@ -30,6 +24,9 @@ script: /assets/js/contact.js
     <p class="field-error" id="message-error" hidden></p>
 
     <button type="submit" class="button">Send message</button>
-    <p class="meta">Messages are delivered by <a href="https://formsubmit.co/">FormSubmit</a>.</p>
+    <p class="meta">Messages are delivered by <a href="https://formspree.io/">Formspree</a>.</p>
   </form>
+  {% else %}
+  <p>The contact form is not available yet. You can email us at <a href="mailto:garmel765@gmail.com">garmel765@gmail.com</a>.</p>
+  {% endif %}
 </div>

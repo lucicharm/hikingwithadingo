@@ -1,5 +1,6 @@
 (() => {
   const form = document.getElementById("contact-form");
+  if (!form) return;
   const summary = document.getElementById("error-summary");
   const fields = [...form.querySelectorAll("input[required], textarea[required]")];
 

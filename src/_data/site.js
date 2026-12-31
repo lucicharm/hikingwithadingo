@@ -15,9 +15,8 @@ export default {
   },
 
   contact: {
-    // FormSubmit sends each message to the address at the end of this URL.
-    // After activating, you can swap the address for the random alias FormSubmit emails you.
-    endpoint: "https://formsubmit.co/garmel765@gmail.com",
+    // Paste the separate blog form endpoint from the Formspree dashboard here.
+    endpoint: "https://formspree.io/f/mjyrzjwg",
   },
 
   map: {

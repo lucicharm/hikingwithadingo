@@ -1,0 +1,30 @@
+{
+  "name": "hikingwithadingo",
+  "version": "1.0.0",
+  "description": "Hiking with a Dingo travel blog",
+  "scripts": {
+    "start": "eleventy --serve",
+    "build": "eleventy",
+    "check:a11y": "node scripts/a11y.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lucicharm/hikingwithadingo.git"
+  },
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/lucicharm/hikingwithadingo/issues"
+  },
+  "homepage": "https://github.com/lucicharm/hikingwithadingo#readme",
+  "devDependencies": {
+    "@11ty/eleventy": "^3.2.0",
+    "@11ty/eleventy-img": "^7.1.1",
+    "@axe-core/playwright": "^4.14.1",
+    "@fontsource/nunito": "^6.0.2",
+    "@fontsource/rye": "^6.0.0",
+    "leaflet": "^1.9.4",
+    "leaflet.markercluster": "^1.5.3",
+    "playwright": "^1.66.1"
+  },
+  "private": true
+}

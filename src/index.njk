@@ -1,0 +1,57 @@
+---
+layout: base.njk
+title: Home
+hasMap: true
+---
+{% from "macros.njk" import tripCard %}
+
+<div class="hero">
+  <img src="/assets/images/hero.svg" alt="" width="1600" height="520" eleventy:ignore>
+  <div class="hero-text wrap">
+    <h1>{{ site.title }}</h1>
+    <p>{{ site.tagline }}</p>
+  </div>
+</div>
+
+<section class="wrap" aria-labelledby="map-heading">
+  <h2 id="map-heading">Where we've wandered</h2>
+  <p id="map-help">Orange pins show the date of each trip; select one for details. A purple circle shows how many trips are close together; select it to zoom in. Use the arrow and zoom buttons, or your keyboard's arrow, plus, and minus keys, to move around.</p>
+  <p><a class="skip-map" href="#trips-heading">Skip the map and go to the trip list</a></p>
+  <div id="map" role="region" aria-label="Map of our trips across the western United States" aria-describedby="map-help">
+    <noscript><p class="map-fallback">The map needs JavaScript. All trips are listed below.</p></noscript>
+  </div>
+  <p><button type="button" class="button secondary" id="map-reset" hidden>Show the whole West</button></p>
+</section>
+
+<section class="wrap" aria-labelledby="trips-heading">
+  <h2 id="trips-heading" tabindex="-1">Trail log, newest first</h2>
+  <ol class="card-grid">
+    {% for trip in collections.trips | reverse %}
+    <li>
+      {{ tripCard(trip, 3) }}
+      {% if trip.data.lat and trip.data.lng %}
+      <button type="button" class="button secondary show-on-map" data-trip="{{ loop.revindex0 }}" hidden>
+        Show on map<span class="visually-hidden">: {{ trip.data.title }}</span>
+      </button>
+      {% endif %}
+    </li>
+    {% endfor %}
+  </ol>
+</section>
+
+{# Data for the map #}
+<div id="map-data" hidden
+  data-tiles="{{ site.map.tileUrl }}"
+  data-attribution="{{ site.map.attribution }}"
+  data-max-zoom="{{ site.map.maxZoom }}"
+  data-bounds="{{ site.map.bounds | json }}"
+  data-route="{{ site.map.showRouteLine }}">
+  {% for trip in collections.trips %}
+  {% if trip.data.lat and trip.data.lng %}
+  <a href="{{ trip.url }}" data-index="{{ loop.index0 }}" data-lat="{{ trip.data.lat }}" data-lng="{{ trip.data.lng }}"
+    data-title="{{ trip.data.title }}" data-date="{{ trip.date | readableDate }}"
+    data-day="{{ trip.date | monthDay }}" data-year="{{ trip.date.getUTCFullYear() }}"
+    data-place="{{ trip.data.region }}, {{ trip.data.state }}">{{ trip.data.title }}</a>
+  {% endif %}
+  {% endfor %}
+</div>

@@ -1,0 +1,36 @@
+---
+layout: base.njk
+title: Search
+script: /assets/js/search.js
+---
+{% from "macros.njk" import tripCard %}
+
+<div class="wrap">
+  <h1>Search the trail log</h1>
+  <form class="search-form" role="search" action="/search/" method="get">
+    <label for="q">Search by place, state, region, or keyword</label>
+    <div class="search-row">
+      <input type="search" id="q" name="q" autocomplete="off">
+      <button type="submit" class="button">Search</button>
+    </div>
+  </form>
+
+  {% for group in [["States", "state"], ["Regions", "region"]] %}
+  <h2 class="chip-heading">{{ group[0] }}</h2>
+  <ul class="chips">
+    {% for value in collections.trips | unique(group[1]) %}
+    <li><a href="/search/?q={{ value | urlencode }}">{{ value }}</a></li>
+    {% endfor %}
+  </ul>
+  {% endfor %}
+
+  <h2>Trips</h2>
+  <p id="search-status" role="status"></p>
+  <ul class="card-grid" id="results">
+    {% for trip in collections.trips | reverse %}
+    <li data-search="{{ [trip.data.title, trip.data.state, trip.data.region, trip.data.summary, (trip.date | readableDate), ((trip.data.tags or []) | join(' ')), (trip.templateContent | plainText)] | join(' ') }}">
+      {{ tripCard(trip, 3) }}
+    </li>
+    {% endfor %}
+  </ul>
+</div>

@@ -1,0 +1,18 @@
+{# SVG art is served as-is; JPG/PNG photos are resized automatically #}
+{% macro picture(src, alt, width, height, eager) -%}
+<img src="{{ src }}" alt="{{ alt }}" width="{{ width or 800 }}" height="{{ height or 600 }}"
+  {%- if eager %} loading="eager"{% endif %}
+  {%- if ".svg" in src %} eleventy:ignore{% endif %}>
+{%- endmacro %}
+
+{% macro tripCard(trip, level) %}
+<article class="card trip-card">
+  {{ picture(trip.data.cover.src, trip.data.cover.alt) }}
+  <div class="card-body">
+    <p class="meta"><time datetime="{{ trip.date | isoDate }}">{{ trip.date | readableDate }}</time></p>
+    <h{{ level }}><a href="{{ trip.url }}">{{ trip.data.title }}</a></h{{ level }}>
+    <p class="place">{{ trip.data.region }}, {{ trip.data.state }}</p>
+    <p>{{ trip.data.summary }}</p>
+  </div>
+</article>
+{% endmacro %}

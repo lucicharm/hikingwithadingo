@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <rect width="800" height="600" fill="#b9a2e3"/>
+  <rect y="230" width="800" height="200" fill="#ffc59a"/>
+  <path d="M0 440l200-310 130 180 120-220 350 350z" fill="#4b3579"/>
+  <path d="M200 130l-58 90 35-14 25 24 27-26 30 10zM450 90l-55 101 33-16 24 26 28-28 33 14z" fill="#fff"/>
+  <path d="M0 420c200-60 500 60 800-20v200H0z" fill="#0f6b6e"/>
+  <g fill="#0a3d40">
+    <path d="M40 510l45-160 45 160zM120 540l55-200 55 200zM600 520l50-180 50 180zM690 500l38-135 38 135z"/>
+  </g>
+  <path d="M0 540c250-60 500 20 800-20v80H0z" fill="#fdf4e6"/>
+</svg>

@@ -1,0 +1,81 @@
+---
+layout: base.njk
+---
+{% from "macros.njk" import picture %}
+
+<article class="wrap trip">
+  <p><a href="/">&larr; All trips</a></p>
+  <h1>{{ title }}</h1>
+  <p class="meta">
+    <time datetime="{{ page.date | isoDate }}">{{ page.date | readableDate }}</time>
+  </p>
+  {% if lat and lng %}
+  <p>Where we started:
+    <a href="https://www.google.com/maps/search/?api=1&amp;query={{ lat }},{{ lng }}">{{ lat | coordinate }}, {{ lng | coordinate }}<span class="visually-hidden"> (open in Google Maps)</span></a>
+  </p>
+  {% endif %}
+  <ul class="chips" aria-label="Find more trips in">
+    <li><a href="/search/?q={{ state | urlencode }}">{{ state }}</a></li>
+    <li><a href="/search/?q={{ region | urlencode }}">{{ region }}</a></li>
+  </ul>
+
+  <figure class="cover">
+    {{ picture(cover.src, cover.alt, 1200, 800, true) }}
+  </figure>
+
+  <div class="prose">{{ content | safe }}</div>
+
+  {% if photos %}
+  <section aria-labelledby="photos-heading">
+    <h2 id="photos-heading">Photos</h2>
+    <ul class="gallery">
+      {% for photo in photos %}
+      <li>
+        <figure class="card">
+          {{ picture(photo.src, photo.alt) }}
+          <figcaption>
+            {{ photo.caption }}
+            <time datetime="{{ (photo.date or page.date) | isoDate }}">{{ (photo.date or page.date) | readableDate }}</time>
+          </figcaption>
+        </figure>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+
+  {% if videos %}
+  <section aria-labelledby="videos-heading">
+    <h2 id="videos-heading">Video</h2>
+    {% for video in videos %}
+    <figure class="video">
+      {% if video.youtube %}
+      <iframe src="https://www.youtube-nocookie.com/embed/{{ video.youtube }}" title="{{ video.title }}"
+        loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen
+        referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      {% else %}
+      <video controls preload="metadata" playsinline poster="{{ video.poster }}" aria-label="{{ video.title }}">
+        <source src="{{ video.file }}" type="video/mp4">
+        {% if video.captions %}<track kind="captions" src="{{ video.captions }}" srclang="en" label="English" default>{% endif %}
+        <a href="{{ video.file }}">Download the video</a>
+      </video>
+      {% endif %}
+      <figcaption>{{ video.title }}</figcaption>
+    </figure>
+    {% if video.transcript %}
+    <details>
+      <summary>Transcript and description: {{ video.title }}</summary>
+      <p>{{ video.transcript }}</p>
+    </details>
+    {% endif %}
+    {% endfor %}
+  </section>
+  {% endif %}
+
+  <nav class="pager" aria-label="More trips">
+    {% set previous = collections.trips | getPreviousCollectionItem(page) %}
+    {% set next = collections.trips | getNextCollectionItem(page) %}
+    {% if previous %}<a class="button secondary" href="{{ previous.url }}">Earlier: {{ previous.data.title }}</a>{% endif %}
+    {% if next %}<a class="button secondary" href="{{ next.url }}">Later: {{ next.data.title }}</a>{% endif %}
+  </nav>
+</article>

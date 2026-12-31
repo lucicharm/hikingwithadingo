@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.url == "/" %}{{ site.title }}{% else %}{{ title }} | {{ site.title }}{% endif %}</title>
+  <meta name="description" content="{{ summary or site.description }}">
+  <link rel="icon" href="{{ site.mascot.src }}">
+  <link rel="stylesheet" href="/vendor/fonts/rye/400.css">
+  <link rel="stylesheet" href="/vendor/fonts/nunito/400.css">
+  <link rel="stylesheet" href="/vendor/fonts/nunito/700.css">
+  {% if hasMap %}
+  <link rel="stylesheet" href="/vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="/vendor/markercluster/MarkerCluster.css">
+  {% endif %}
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="/">
+        <img src="{{ site.mascot.src }}" alt="" width="64" height="64" eleventy:ignore>
+        <span>{{ site.title }}</span>
+      </a>
+      <nav aria-label="Main">
+        <ul class="nav-list">
+          {% for item in nav %}
+          <li>
+            <a href="{{ item.url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>
+              {% if item.icon == "search" %}
+              <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="24" height="24"><circle cx="10" cy="10" r="6.5" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M15 15l6 6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+              <span class="visually-hidden">{{ item.label }}</span>
+              {% else %}{{ item.label }}{% endif %}
+            </a>
+          </li>
+          {% endfor %}
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    {{ content | safe }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>{{ site.tagline }}</p>
+      <p>&copy; {{ buildYear }} Scott &amp; Melissa. <a href="/contact/">Send us a message</a>.</p>
+    </div>
+  </footer>
+
+  {% if hasMap %}
+  <script src="/vendor/leaflet/leaflet.js" defer></script>
+  <script src="/vendor/markercluster/leaflet.markercluster.js" defer></script>
+  <script src="/assets/js/map.js" defer></script>
+  {% endif %}
+  {% if script %}<script src="{{ script }}" defer></script>{% endif %}
+</body>
+</html>

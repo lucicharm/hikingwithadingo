@@ -7,10 +7,10 @@ lat: 33.39759
 lng: -111.34791
 summary: Past hoodoos to a grand view of Weavers Needle.
 cover:
-  src: /assets/photos/placeholder-canyon.svg
+  src: /assets/photos/2026-12-23/peralta1.jpg
   alt: Placeholder illustration of layered canyon walls
 photos:
-  - src: /assets/photos/placeholder-canyon.svg
+  - src: /assets/photos/2026-12-23/weavers-needle.jpg
     alt: Placeholder illustration of layered canyon walls
     caption: Lorem ipsum dolor sit amet.
   - src: /assets/photos/placeholder-desert.svg

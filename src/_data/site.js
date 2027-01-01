@@ -1,7 +1,7 @@
 // Site-wide settings. Edit these values to change text and images across the whole site.
 export default {
   title: "Hiking with a Dingo",
-  tagline: "Two humans, one dingo-ish dog, and a lot of red dirt.",
+  tagline: "Two humans, one dingo, and a lot of dirt.",
   description:
     "Scott, Melissa, and Pica's photo and video journal of hikes in the deserts, canyons, and mountains of the United States.",
 

@@ -7,7 +7,7 @@ lat: 36.23985
 lng: -114.17076
 summary: From a desert spring to a gap in the granite mountains.
 cover:
-  src: /assets/photos/placeholder-desert.svg
+  src: /assets/photos/2026-11-27/grapevine-spring.jpg
   alt: Placeholder illustration of red desert mesas and a saguaro at sunset
 photos:
   - src: /assets/photos/placeholder-desert.svg

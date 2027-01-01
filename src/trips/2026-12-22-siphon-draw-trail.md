@@ -7,13 +7,13 @@ lat: 33.44992
 lng: -111.47399
 summary: Up the slickrock beneath the Flatiron.
 cover:
-  src: /assets/photos/siphon-draw1.jpg
+  src: /assets/photos/2026-12-22/siphon-draw1.jpg
   alt: Looking up the trail at Flat Iron
 photos:
-  - src: /assets/photos/siphon-draw1.jpg
+  - src: /assets/photos/2026-12-22/siphon-draw2.jpg
     alt: Looking up the trail at Flat Iron
     caption: Looking up the trail at Flat Iron
-  - src: /assets/photos/siphon-draw1.jpg
+  - src: /assets/photos/2026-12-22/siphon-draw3.jpg
     alt: Looking up the trail at Flat Iron
     caption: Looking up the trail at Flat Iron
 videos:

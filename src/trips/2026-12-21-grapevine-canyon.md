@@ -7,13 +7,13 @@ lat: 35.22610
 lng: -114.68181
 summary: Beside petroglyphs and a trickle of winter water.
 cover:
-  src: /assets/photos/placeholder-canyon.svg
+  src: /assets/photos/2026-12-21/grapevine-canyon.svg
   alt: Placeholder illustration of layered canyon walls
 photos:
-  - src: /assets/photos/placeholder-canyon.svg
+  - src: /assets/photos/2026-12-21/grapevine-canyon.svg
     alt: Placeholder illustration of layered canyon walls
     caption: Lorem ipsum dolor sit amet.
-  - src: /assets/photos/placeholder-desert.svg
+  - src: /assets/photos/2026-12-21/grapevine-canyon2.svg
     alt: Placeholder illustration of a desert at sunset
     caption: Consectetur adipiscing elit.
 videos:

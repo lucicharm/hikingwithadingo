@@ -10,10 +10,16 @@ cover:
   src: /assets/photos/water_canyon.JPEG
   alt: The frozen spring in Water canyon
 photos:
-  - src: /assets/photos/water_canyon.JPEG
+  - src: /assets/photos/2026-12-26/water_canyon.JPEG
     alt: The frozen spring in Water canyon
     caption: Lorem ipsum dolor sit amet.
-  - src: /assets/photos/placeholder-canyon.svg
+  - src: /assets/photos/2026-12-26/water_canyon1.jpg
+    alt: Placeholder illustration of layered canyon walls
+    caption: Consectetur adipiscing elit.
+  - src: /assets/photos/2026-12-26/water_canyon2.jpg
+    alt: Placeholder illustration of layered canyon walls
+    caption: Consectetur adipiscing elit.
+  - src: /assets/photos/2026-12-26/water_canyon3.jpg
     alt: Placeholder illustration of layered canyon walls
     caption: Consectetur adipiscing elit.
 videos:

@@ -27,6 +27,6 @@ export default {
     // Southwest and northeast corners of the western U.S. as [latitude, longitude]
     bounds: [[31.0, -124.8], [49.0, -102.0]],
     // Draws a dashed line between trips in date order
-    showRouteLine: true,
+    showRouteLine: false,
   },
 };

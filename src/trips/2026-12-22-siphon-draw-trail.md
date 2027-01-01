@@ -7,15 +7,15 @@ lat: 33.44992
 lng: -111.47399
 summary: Up the slickrock beneath the Flatiron.
 cover:
-  src: /assets/photos/placeholder-desert.svg
-  alt: Placeholder illustration of red desert mesas and a saguaro at sunset
+  src: /assets/photos/siphon-draw1.jpg
+  alt: Looking up the trail at Flat Iron
 photos:
-  - src: /assets/photos/placeholder-desert.svg
-    alt: Placeholder illustration of a desert at sunset
-    caption: Lorem ipsum dolor sit amet.
-  - src: /assets/photos/placeholder-canyon.svg
-    alt: Placeholder illustration of layered canyon walls
-    caption: Consectetur adipiscing elit.
+  - src: /assets/photos/siphon-draw1.jpg
+    alt: Looking up the trail at Flat Iron
+    caption: Looking up the trail at Flat Iron
+  - src: /assets/photos/siphon-draw1.jpg
+    alt: Looking up the trail at Flat Iron
+    caption: Looking up the trail at Flat Iron
 videos:
   - title: Placeholder video of a desert sunset
     file: /assets/video/placeholder.mp4

@@ -21,6 +21,7 @@ layout: base.njk
 
   <figure class="cover">
     {{ picture(cover.src, cover.alt, 1200, 800, true) }}
+    <div class="photo-full" hidden>{{ picture(cover.src, cover.alt, 1600, 1200) }}</div>
   </figure>
 
   <div class="prose">{{ content | safe }}</div>
@@ -33,6 +34,7 @@ layout: base.njk
       <li>
         <figure class="card">
           {{ picture(photo.src, photo.alt) }}
+          <div class="photo-full" hidden>{{ picture(photo.src, photo.alt, 1600, 1200) }}</div>
           <figcaption>
             {{ photo.caption }}
             <time datetime="{{ (photo.date or page.date) | isoDate }}">{{ (photo.date or page.date) | readableDate }}</time>
@@ -79,3 +81,32 @@ layout: base.njk
     {% if next %}<a class="button secondary" href="{{ next.url }}">Later: {{ next.data.title }}</a>{% endif %}
   </nav>
 </article>
+
+<dialog class="photo-dialog" aria-labelledby="photo-dialog-title">
+  <div class="photo-dialog-header">
+    <h2 id="photo-dialog-title" class="visually-hidden">Enlarged photo</h2>
+    <p class="photo-dialog-caption" hidden></p>
+    <div class="photo-dialog-navigation" hidden>
+      <button class="button secondary photo-icon-button photo-previous" type="button" aria-label="Previous photo" title="Previous photo">
+        <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M15 5l-7 7 7 7"/>
+        </svg>
+      </button>
+      <span class="photo-position" aria-hidden="true"></span>
+      <button class="button secondary photo-icon-button photo-next" type="button" aria-label="Next photo" title="Next photo">
+        <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M9 5l7 7-7 7"/>
+        </svg>
+      </button>
+    </div>
+    <form method="dialog" class="photo-close">
+      <button class="button secondary photo-icon-button" type="submit" aria-label="Close" title="Close" autofocus>
+        <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+          <path d="M5 5l14 14M19 5L5 19"/>
+        </svg>
+      </button>
+    </form>
+  </div>
+  <div class="photo-dialog-image"></div>
+  <p class="visually-hidden photo-announcement" aria-live="polite" aria-atomic="true"></p>
+</dialog>

@@ -21,6 +21,10 @@ The home page, map, search and state/region links update themselves. The short n
 
 Photos are resized for the web automatically, and location data is removed from the published copies. The **original files in this public repo keep it**, so remove location data before committing if that matters. iPhone HEIC files must be exported as JPG first.
 
+For a sharp enlarged view, use photos at least 1600 pixels wide when possible; the site generates versions up to 1600 pixels wide and does not add detail to smaller images. JPG is a good choice for photographs. Keep the original composition for the enlarged view: gallery thumbnails are center-cropped to 4:3, and trip cover photos to 3:2, so keep important subjects away from the edges. Describe each photo in its alt text and add a useful caption.
+
+Select a photo card to enlarge it. In the viewer, use the previous and next buttons or the left and right arrow keys to browse; Escape closes it. Photos remain visible when JavaScript is unavailable.
+
 Put videos on YouTube when you can. GitHub rejects files over 100 MB, and a published site is limited to 1 GB.
 
 ## Change other things

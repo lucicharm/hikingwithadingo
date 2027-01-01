@@ -4,11 +4,8 @@ const caption = dialog.querySelector(".photo-dialog-caption");
 const navigation = dialog.querySelector(".photo-dialog-navigation");
 const position = dialog.querySelector(".photo-position");
 const announcement = dialog.querySelector(".photo-announcement");
-const cover = document.querySelector(".trip .cover");
 const gallery = [...document.querySelectorAll(".trip .gallery figure")];
-const photoSource = (figure) => figure.querySelector(".photo-full img").getAttribute("src");
-const matchingCover = gallery.find((figure) => photoSource(figure) === photoSource(cover));
-const slides = matchingCover ? gallery : [cover, ...gallery];
+const slides = gallery;
 let current = 0;
 
 function showPhoto(index) {
@@ -28,7 +25,7 @@ function showPhoto(index) {
   announcement.textContent = `Photo ${current + 1} of ${slides.length}: ${figure.querySelector(".photo-full img").alt}`;
 }
 
-for (const figure of [cover, ...gallery]) {
+for (const figure of gallery) {
   const image = figure.querySelector(".photo-full img");
   const button = document.createElement("button");
   button.type = "button";
@@ -39,7 +36,7 @@ for (const figure of [cover, ...gallery]) {
   figure.append(button);
 
   button.addEventListener("click", () => {
-    showPhoto(slides.indexOf(figure === cover && matchingCover ? matchingCover : figure));
+    showPhoto(slides.indexOf(figure));
     dialog.showModal();
   });
 }

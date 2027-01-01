@@ -7,15 +7,12 @@ lat: 36.44041
 lng: -114.20103
 summary: Among goblin-shaped red sandstone fins.
 cover:
-  src: /assets/photos/placeholder-desert.svg
-  alt: Placeholder illustration of red desert mesas and a saguaro at sunset
+  src: /assets/photos/2026-11-26/little-finland.jpg
+  alt: Little Finland from a distance
 photos:
-  - src: /assets/photos/placeholder-canyon.svg
-    alt: Placeholder illustration of layered canyon walls
-    caption: Lorem ipsum dolor sit amet.
-  - src: /assets/photos/placeholder-desert.svg
-    alt: Placeholder illustration of a desert at sunset
-    caption: Consectetur adipiscing elit.
+  - src: /assets/photos/2026-11-26/little-finland.jpg
+    alt: Little Finland from a distance
+    caption: Little Finland from a distance
 videos:
   - title: Placeholder video of a desert sunset
     file: /assets/video/placeholder.mp4

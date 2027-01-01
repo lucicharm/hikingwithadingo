@@ -1,11 +1,11 @@
 ---
-title: Peralta Canyon to Weaver Needle Viewpoint
+title: Peralta Canyon to Weavers Needle Viewpoint
 date: 2026-12-23
 state: Arizona
 region: Superstition Mountains
 lat: 33.39759
 lng: -111.34791
-summary: Past hoodoos to a grand view of Weaver's Needle.
+summary: Past hoodoos to a grand view of Weavers Needle.
 cover:
   src: /assets/photos/placeholder-canyon.svg
   alt: Placeholder illustration of layered canyon walls

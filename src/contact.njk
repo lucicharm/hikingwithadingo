@@ -6,7 +6,7 @@ script: /assets/js/contact.js
 <div class="wrap narrow">
   <h1>Holler at us</h1>
   {% if site.contact.endpoint %}
-  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. All fields are required.</p>
+  <p>All fields are required.</p>
 
   <form class="contact-form" id="contact-form" action="{{ site.contact.endpoint }}" method="post">
     <input type="hidden" name="_next" value="{{ site.url }}/thanks/">

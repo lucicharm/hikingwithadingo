@@ -11,11 +11,8 @@ cover:
   alt: Placeholder illustration of layered canyon walls
 photos:
   - src: /assets/photos/2026-12-23/weavers-needle.jpg
-    alt: Placeholder illustration of layered canyon walls
-    caption: Lorem ipsum dolor sit amet.
-  - src: /assets/photos/placeholder-desert.svg
-    alt: Placeholder illustration of a desert at sunset
-    caption: Consectetur adipiscing elit.
+    alt: Weavers needle
+    caption: Weavers Needle as seen from the viewpoint
 videos:
   - title: Placeholder video of a desert sunset
     file: /assets/video/placeholder.mp4

@@ -8,14 +8,11 @@ lng: -114.17076
 summary: From a desert spring to a gap in the granite mountains.
 cover:
   src: /assets/photos/2026-11-27/grapevine-spring.jpg
-  alt: Placeholder illustration of red desert mesas and a saguaro at sunset
+  alt: Burros on the way to grapevine spring
 photos:
-  - src: /assets/photos/placeholder-desert.svg
-    alt: Placeholder illustration of a desert at sunset
-    caption: Lorem ipsum dolor sit amet.
-  - src: /assets/photos/placeholder-canyon.svg
-    alt: Placeholder illustration of layered canyon walls
-    caption: Consectetur adipiscing elit.
+  - src: /assets/photos/2026-11-27/grapevine-spring.jpg
+    alt: Burros on the way to grapevine spring
+    caption: Burros on the way to grapevine spring
 videos:
   - title: Placeholder video of a desert sunset
     file: /assets/video/placeholder.mp4
@@ -27,4 +24,4 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praes
 
 ## Trail notes
 
-Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla.
+Grapevine Spring to Pierson gap was primarily a road hike we did while looking at the granite mountains in the southern end of Gold Butte National Monument. As always, Scott was looking for potential undiscovered climbing potential.

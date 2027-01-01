@@ -13,7 +13,7 @@ photos:
   - src: /assets/photos/2026-12-21/grapevine-canyon.jpg
     alt: Placeholder illustration of layered canyon walls
     caption: Lorem ipsum dolor sit amet.
-  - src: /assets/photos/2026-12-21/grapevine-canyon2.svg
+  - src: /assets/photos/2026-12-21/grapevine-canyon2.jpg
     alt: Placeholder illustration of a desert at sunset
     caption: Consectetur adipiscing elit.
 videos:
@@ -27,4 +27,4 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praes
 
 ## Trail notes
 
-Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla.
+Grapevine Canyon is a canyon hike within the Lake Mead National Recreation Area. We discovered it while expoloring Spirit Mountain. We camped at Spirit Mountain on our way to the Superstition mountains. I assume the canyon is named after the grapevines that grow within the canyon. It has the highest concentration of ancient pictographs I have ever seen.

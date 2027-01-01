@@ -14,8 +14,8 @@ photos:
     alt: Looking up the trail at Flat Iron
     caption: Looking up the trail at Flat Iron
   - src: /assets/photos/2026-12-22/siphon-draw3.jpg
-    alt: Looking up the trail at Flat Iron
-    caption: Looking up the trail at Flat Iron
+    alt: Looking into the valley from the Siphon Draw trail
+    caption: Looking into the valley from the Siphon Draw trail
 videos:
   - title: Placeholder video of a desert sunset
     file: /assets/video/placeholder.mp4

@@ -7,21 +7,21 @@ lat: 37.03807
 lng: -112.95551
 summary: From a narrow canyon up to snowy high country.
 cover:
-  src: /assets/photos/2026-12-26/water_canyon.JPEG
+  src: /assets/photos/2026-12-26/water_canyon.jpg
   alt: The frozen spring in Water canyon
 photos:
-  - src: /assets/photos/2026-12-26/water_canyon.JPEG
+  - src: /assets/photos/2026-12-26/water_canyon.jpg
     alt: The frozen spring in Water canyon
-    caption: Lorem ipsum dolor sit amet.
+    caption: The frozen spring in Water canyon
   - src: /assets/photos/2026-12-26/water-canyon1.jpg
-    alt: Placeholder illustration of layered canyon walls
-    caption: Consectetur adipiscing elit.
+    alt: Looking up into the canyons from Hildale
+    caption: Looking up into the canyons from Hildale
   - src: /assets/photos/2026-12-26/water-canyon2.jpg
-    alt: Placeholder illustration of layered canyon walls
-    caption: Consectetur adipiscing elit.
+    alt: Ice coating the canyon wall
+    caption: Ice coating the canyon wall
   - src: /assets/photos/2026-12-26/water-canyon3.jpg
-    alt: Placeholder illustration of layered canyon walls
-    caption: Consectetur adipiscing elit.
+    alt: Looking up at the mountains from Maxwell park
+    caption: Looking up at the mountains from Maxwell park
 videos:
   - title: Placeholder video of a desert sunset
     file: /assets/video/placeholder.mp4

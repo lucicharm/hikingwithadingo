@@ -27,6 +27,4 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praes
 
 ## Trail notes
 
-Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla. Class aptent taciti sociosqu ad litora torquent per conubia nostra.
-
-Curabitur sodales ligula in libero. Sed dignissim lacinia nunc. Curabitur tortor. Pellentesque nibh. Aenean quam. In scelerisque sem at dolor.
+Little Finland is a popular area of the Gold Butte National Monument filled with sandstone formations. We did not stick to a trail but rather wandered from a nearby road several miles to the heart of the formations. We were warned that the road to the main parking area may be impassable in our Subaru after recent rains so we parked elsewhere and walked in.

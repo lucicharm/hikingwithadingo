@@ -33,4 +33,4 @@ Water canyon spring in Hildale, Utah.
 
 ## Trail notes
 
-Water canyon trail starts in Hildatl, Utah. About a mile in, there is a spring giving the canyon its name. It was frozen when we went and required care to get past it. 
+Water canyon trail starts in Hildale, Utah. About a mile in, there is a spring giving the canyon its name. It was frozen when we went and required care to get past it. 
